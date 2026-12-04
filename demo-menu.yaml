@@ -1,0 +1,24 @@
+- main [ref=f1e1]:
+  - img "background" [ref=f1e2]
+  - generic:
+    - generic: 看脸 吃饭
+    - generic: 得分 0
+    - generic: 不适度
+  - generic:
+    - generic:
+      - img "food"
+  - generic:
+    - generic:
+      - generic: 无脸
+      - generic: 未检测
+    - generic: 加载中……
+  - generic [ref=f1e5]:
+    - button "切换到英文" [ref=f1e6] [cursor=pointer]: EN
+    - generic [ref=f1e7]:
+      - heading "看脸吃饭" [level=1] [ref=f1e8]
+      - paragraph [ref=f1e9]: 高位截瘫，脖子以下全线停摆。护士照旧按时投喂，你只剩一张脸能表态——请珍惜这张脸。
+      - button "开始并校准" [ref=f1e10] [cursor=pointer]
+      - generic [ref=f1e11]:
+        - button "键盘演示（无摄像头）" [ref=f1e12] [cursor=pointer]
+        - button "面部调试" [ref=f1e13] [cursor=pointer]
+      - paragraph [ref=f1e14]: 摄像头画面只在本地处理。

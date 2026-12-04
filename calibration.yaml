@@ -1,0 +1,20 @@
+- main [ref=e1]:
+  - img "background" [ref=e2]
+  - generic:
+    - generic: 看脸 吃饭
+    - generic: 得分 0
+    - generic: 不适度
+  - generic:
+    - generic:
+      - img "food"
+  - generic:
+    - generic:
+      - generic: 无脸
+      - generic: 未检测
+    - generic: 加载中……
+  - generic [ref=e5]:
+    - button "切换到英文" [ref=e6] [cursor=pointer]: EN
+    - generic [ref=e7]:
+      - heading "无法开始" [level=1] [ref=e17]
+      - paragraph [ref=e18]: Permission denied
+      - paragraph [ref=e19]: 请授予摄像头权限，并用支持 WebRTC 的浏览器（桌面版 Chrome/Edge）打开。

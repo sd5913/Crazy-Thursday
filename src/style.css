@@ -494,6 +494,8 @@ body { margin: 0; }
 /* Calibration: keep Start sampling and Skip clearly separated. */
 .calibration-actions { margin-top: 1.2rem; }
 .calibration-actions button { margin-top: 0; }
+/* Red underline emphasis on the key pose words, matching the 67 stat highlight. */
+.tutorial-highlight { color: #ff4d6d; text-decoration: underline; }
 
 /* Result share card shown on Game Over (the failure-frame composite). */
 .result-card {
